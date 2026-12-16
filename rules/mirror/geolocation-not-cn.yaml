@@ -1,5 +1,5 @@
 # Auto-mirrored from MetaCubeX/meta-rules-dat
-# Sync time (UTC): 2026-12-14T20:45:38Z
+# Sync time (UTC): 2026-12-16T00:18:08Z
 # DO NOT edit manually — changes will be overwritten
 payload:
     - 1password.drift.click
@@ -852,8 +852,8 @@ payload:
     - +.apple
     - +.android
     - +.amazon
-    - +.jetbrains.space
-    - +.apple.hr
+    - +.jetbrains.team
+    - +.ntdtv.se
     - +.12joursdecadeauxdeitunes.com
     - +.12vpn.com
     - +.12vpn.net
@@ -2096,6 +2096,7 @@ payload:
     - +.alexanderstreet.com
     - +.alfa.me
     - +.alfabank.ru
+    - +.alfabank.sale
     - +.alfabank.st
     - +.alfadirect.ru
     - +.zim.vn
@@ -2749,7 +2750,7 @@ payload:
     - +.apple.fr
     - +.apple.hamburg
     - +.apple.hn
-    - +.jiuse.ai
+    - +.apple.hr
     - +.apple.hu
     - +.apple.ie
     - +.apple.in
@@ -3860,7 +3861,7 @@ payload:
     - +.beatbydremonster.com
     - +.beatbydreuk2014.com
     - +.beatdrdres.com
-    - +.jitsi.org
+    - +.beatfactoryoutlets.com
     - +.beatmonstersaustralia.net
     - +.beats-by-dre-australia.com
     - +.beats-bydrdre.net
@@ -11854,7 +11855,7 @@ payload:
     - +.hentaipaw.com
     - +.hentaiplay.net
     - +.hentaiporn.com
-    - +.hentaipornonly.com
+    - +.jiuse.ai
     - +.hentaiprn.com
     - +.hentaiprno.com
     - +.hentaipros.com
@@ -14023,8 +14024,8 @@ payload:
     - +.jetbrains.net
     - +.jetbrains.org
     - +.jetbrains.ru
+    - +.jetbrains.space
     - +.000webhost.com
-    - +.jetbrains.team
     - +.jetfuelapp.com
     - +.jetfuelapps.com
     - +.jex.com
@@ -14060,10 +14061,10 @@ payload:
     - +.jira-tcsbank.ru
     - +.jira.com
     - +.jitouch.com
-    - +.beatfactoryoutlets.com
+    - +.jitsi.org
+    - +.hentaipornonly.com
     - +.12diasderegalosdeitunes.pe
-    - +.mewe.com
-    - +.jiuse.icu
+    - +.rfa.org
     - +.jiuse.io
     - +.jiuse6666.com
     - +.jiuse821.com
@@ -15803,7 +15804,7 @@ payload:
     - +.workspaceair.com
     - +.metrotoons.com
     - +.meuhentai.com
-    - +.worksmobile.com
+    - +.mewe.com
     - +.mexc.co
     - +.mexc.com
     - +.mexcsensors.com
@@ -15827,18 +15828,18 @@ payload:
     - +.mhradio.org
     - +.mhshosting.com
     - +.mhwindow.org
+    - +.worksmobile.com
     - +.workplaceusecases.com
     - +.workplace.com
     - +.workers.dev
-    - +.workerempowerment.org
     - +.mi9cdn.com
     - +.miadidas.com
     - +.miamifintechfestival.com
     - +.miaomwu.com
     - +.miaopa.net
-    - +.workatruna.com
+    - +.workerempowerment.org
     - +.michill.jp
-    - +.work2icu.org
+    - +.workatruna.com
     - +.mickey.tv
     - +.mickybells.com
     - +.micoach.com
@@ -15941,7 +15942,7 @@ payload:
     - +.microsoftsqlserver.com
     - +.microsoftstart.com
     - +.microsoftstore.com
-    - +.wordpress.tv
+    - +.work2icu.org
     - +.microsoftstream.com
     - +.microsoftteams.com
     - +.microsofttradein.com
@@ -15952,7 +15953,7 @@ payload:
     - +.midentsolutions.com
     - +.midjourney.com
     - +.midoushe.com
-    - +.wordpress.org
+    - +.wordpress.tv
     - +.miexnoviadesnuda.com
     - +.mihomeone.info
     - +.mihua.org
@@ -15960,7 +15961,7 @@ payload:
     - +.miiverse.com
     - +.mij.rip
     - +.mikanani.me
-    - +.wordpress.net
+    - +.wordpress.org
     - +.mikesoltys.com
     - +.mikrotik.com
     - +.miktex.org
@@ -16021,7 +16022,7 @@ payload:
     - +.minecraftshop.com
     - +.mingdemedia.org
     - +.minghui-school.org
-    - +.wordpress.com
+    - +.wordpress.net
     - +.minghui.org
     - +.mingjinglishi.com
     - +.mingjingnews.com
@@ -16051,7 +16052,7 @@ payload:
     - +.mini-connected.at
     - +.mini-connected.be
     - +.mini-connected.ch
-    - +.wordcamp.org
+    - +.wordpress.com
     - +.mini-connected.com
     - +.mini-connected.cz
     - +.mini-connected.de
@@ -16101,6 +16102,7 @@ payload:
     - +.mini.cc
     - +.mini.ch
     - +.mini.cl
+    - +.wordcamp.org
     - +.woopie.tv
     - +.woopie.jp
     - +.woolyss.com
@@ -16108,8 +16110,8 @@ payload:
     - +.woolite.us
     - +.woolite.pl
     - +.woolite.com
-    - +.woolite.ca
     - +.mini.com
+    - +.woolite.ca
     - +.woodmancastingx.com
     - +.wonporn.net
     - +.wonporn.com
@@ -16132,7 +16134,6 @@ payload:
     - +.woflthenewsstation.com
     - +.wofl.tv
     - +.woeser.com
-    - +.wo.tc
     - +.mini.cz
     - +.mini.de
     - +.mini.dk
@@ -16232,15 +16233,15 @@ payload:
     - +.miniso.by
     - +.miniso.ca
     - +.miniso.co
+    - +.wo.tc
     - +.wnoaissulli1.com
-    - +.wnacg.org
     - +.miniso.com
+    - +.wnacg.org
     - +.wnacg.link
     - +.wnacg.com
     - +.wn.com
     - +.wmt.co
     - +.wmfusercontent.org
-    - +.wmflabs.org
     - +.miniso.ge
     - +.miniso.ie
     - +.miniso.jp
@@ -16253,7 +16254,7 @@ payload:
     - +.minisoindia.com
     - +.minisojordan.com
     - +.minisokorea.com
-    - +.wmcloud.org
+    - +.wmflabs.org
     - +.minisothailand.com
     - +.minisovietam.vn
     - +.minispace.com
@@ -16294,11 +16295,11 @@ payload:
     - +.miraheze.org
     - +.mirailab.tech
     - +.mirandaicq.com
-    - +.wm18s.buzz
+    - +.wmcloud.org
     - +.miroguide.com
     - +.mirror.xyz
     - +.mirrorbooks.com
-    - +.wldberris.ru
+    - +.wm18s.buzz
     - +.mirrormedia.mg
     - +.mirrorsedge.com
     - +.mirrorsedge.jp
@@ -16314,19 +16315,19 @@ payload:
     - +.missav123.com
     - +.misshotgirls.com
     - +.misskey-square.net
+    - +.wldberris.ru
     - +.wkap.nl
-    - +.wjny-one.sbs
     - +.misskey.art
     - +.misskey.cloud
     - +.misskey.design
     - +.misskey.flowers
-    - +.wjbk.org
+    - +.wjny-one.sbs
     - +.misskey.gg
     - +.misskey.io
+    - +.wjbk.org
     - +.wizcrafts.net
-    - +.wiz-s.jp
     - +.misskey.stream
-    - +.wixstatic.com
+    - +.wiz-s.jp
     - +.misskeyusercontent.jp
     - +.mistral.ai
     - +.mistresskym.com
@@ -16341,21 +16342,21 @@ payload:
     - +.miuipolska.pl
     - +.mixasiansex.com
     - +.mixero.com
-    - +.wixsite.com
+    - +.wixstatic.com
     - +.mixi.jp
     - +.mixi.net
     - +.mixmaturesex.com
     - +.mixvintagesex.com
     - +.mixx.com
+    - +.wixsite.com
     - +.wixmp.com
-    - +.wixipedia.net
     - +.mizzmona.com
     - +.mji.rip
     - +.mjj.rip
     - +.mjj.today
     - +.mjv-art.org
+    - +.wixipedia.net
     - +.wixapps.net
-    - +.wixanswers.com
     - +.mkb.ru
     - +.mkt.com
     - +.mktdns.com
@@ -16368,11 +16369,11 @@ payload:
     - +.mm-cg.com
     - +.mm9841.cc
     - +.mmaaxx.com
-    - +.wix.com
+    - +.wixanswers.com
     - +.mmdnn.com
-    - +.wix-code.com
+    - +.wix.com
     - +.mmgy.cc
-    - +.witopia.net
+    - +.wix-code.com
     - +.mmmanual.com
     - +.mmonsterheadphones.net
     - +.mmscdh.one
@@ -16381,7 +16382,7 @@ payload:
     - +.mmtv.life
     - +.mmwxl27.top
     - +.mo.co
-    - +.withyoutube.com
+    - +.witopia.net
     - +.mobatek.net
     - +.mobile-icq.com
     - +.mobile.de
@@ -16397,7 +16398,7 @@ payload:
     - +.mobileview.page
     - +.mobilevrxxx.com
     - +.mobileways.de
-    - +.withgoogle.com
+    - +.withyoutube.com
     - +.mobmyanmar.com
     - +.moby.to
     - +.mochajs.org
@@ -16424,7 +16425,7 @@ payload:
     - +.moeshare.cc
     - +.moex.com
     - +.moez-m.com
-    - +.wistia.net
+    - +.withgoogle.com
     - +.mofos.com
     - +.mofosex.com
     - +.mofosnetwork.com
@@ -16444,7 +16445,7 @@ payload:
     - +.mom-gfs.com
     - +.mom-sex-videos.com
     - +.mom50.com
-    - +.wistia.com
+    - +.wistia.net
     - +.momentumms.com
     - +.momesear-chs.buzz
     - +.momfucktube.com
@@ -16452,10 +16453,10 @@ payload:
     - +.mommystoytime.com
     - +.momo.dm
     - +.momo5188.com
-    - +.wispbyte.com
+    - +.wistia.com
     - +.momon-ga.com
     - +.momoniji.com
-    - +.wish.com
+    - +.wispbyte.com
     - +.momotk.com
     - +.moms-sex-videos.com
     - +.momsbangteens.com
@@ -16476,9 +16477,9 @@ payload:
     - +.monbeats2013.com
     - +.mondex.org
     - +.moneta.ru
-    - +.wisevid.com
+    - +.wish.com
     - +.moneydj.com
-    - +.wisekey.com
+    - +.wisevid.com
     - +.moneywithfacebook.com
     - +.mongodb.com
     - +.mongodb.org
@@ -16570,18 +16571,18 @@ payload:
     - +.moresci.sale
     - +.morewithautodesk.com
     - +.morganclaypool.com
-    - +.wiseid.com
+    - +.wisekey.com
     - +.morningsun.org
     - +.mornporn.com
     - +.morphcharts.com
+    - +.wiseid.com
     - +.wisecoin.com
     - +.wise.com
-    - +.wise-research.com
     - +.mortein.com
+    - +.wise-research.com
     - +.wiresock.net
     - +.wireshark.org
     - +.wiremoneytoirelandwithxoomeasierandcheaper.com
-    - +.wirelessreach.com
     - +.morteincam.com
     - +.mos.ru
     - +.mosavi.io
@@ -16597,15 +16598,15 @@ payload:
     - +.motorola.ca
     - +.motorola.cl
     - +.motorola.co
+    - +.wirelessreach.com
     - +.wireless.radio
     - +.wireguard.com
     - +.wiredpen.com
-    - +.wiredbytes.com
     - +.motorola.com
+    - +.wiredbytes.com
     - +.wired.com
     - +.wire.com
     - +.wipower.com
-    - +.wionews.com
     - +.motorola.de
     - +.motorola.es
     - +.motorola.fr
@@ -16658,7 +16659,7 @@ payload:
     - +.mozilla.lt
     - +.mozilla.net
     - +.mozilla.org
-    - +.winudf.com
+    - +.wionews.com
     - +.mozilla.pe
     - +.mozilla.pt
     - +.mozilla.ro
@@ -16682,7 +16683,7 @@ payload:
     - +.mpv.io
     - +.mpweekly.com
     - +.mql5.com
-    - +.winticket.jp
+    - +.winudf.com
     - +.mr-tireman.jp
     - +.mradx.net
     - +.mray.club
@@ -16726,8 +16727,8 @@ payload:
     - +.msi.com
     - +.msidentity.com
     - +.msinnovationchallenge.com
+    - +.winticket.jp
     - +.wintermute.com
-    - +.winning11.com
     - +.msn.com
     - +.msn.net
     - +.msnewskids.com
@@ -16763,7 +16764,7 @@ payload:
     - +.muchohentai.com
     - +.muchomasporno.com
     - +.mucinex.ca
-    - +.wink.ru
+    - +.winning11.com
     - +.mucinex.com
     - +.mucinex.net
     - +.mucinex.tv
@@ -16772,7 +16773,7 @@ payload:
     - +.mudfish.net
     - +.mudvod.tv
     - +.muji.com
-    - +.wink.am
+    - +.wink.ru
     - +.muji.eu
     - +.muji.net
     - +.muji.tw
@@ -16787,10 +16788,10 @@ payload:
     - +.multiplydiversity.com
     - +.multporn.net
     - +.muncloud.dog
-    - +.winhec.net
+    - +.wink.am
     - +.muramura.tv
     - +.muryouav.net
-    - +.winhec.com
+    - +.winhec.net
     - +.muscache.com
     - +.muscdn.com
     - +.musclegirlflix.com
@@ -16827,14 +16828,14 @@ payload:
     - +.mxshm.site
     - +.my-enema.com
     - +.my-formosa.com
-    - +.wingy.site
+    - +.winhec.com
     - +.my-magazine.me
     - +.my-manager-account.com
-    - +.wingamestore.com
+    - +.wingy.site
     - +.my-tbank.ru
     - +.my.com
     - +.my.games
-    - +.wing.com
+    - +.wingamestore.com
     - +.my13la.com
     - +.my1stflame.com
     - +.my20dc.com
@@ -16964,7 +16965,7 @@ payload:
     - +.myparagliding.com
     - +.mypearson.com
     - +.mypearsonenglish.ch
-    - +.windy.com
+    - +.wing.com
     - +.mypearsonshop.mx
     - +.mypikpak.com
     - +.mypikpak.net
@@ -16984,7 +16985,7 @@ payload:
     - +.myproseries.com
     - +.myq2.com
     - +.myqnapcloud.com
-    - +.windsurf.com
+    - +.windy.com
     - +.myradio.hk
     - +.myrewardzone.com
     - +.myrimmingporn.com
@@ -17007,15 +17008,15 @@ payload:
     - +.mythicentertainment.com
     - +.mythicentertainment.net
     - +.mythicgames.com
-    - +.windsurf.build
+    - +.windsurf.com
     - +.mytokenapi.com
     - +.mytopf.com
     - +.mytrannycams.com
     - +.mytrk.link
     - +.mytvsuper.com
     - +.myvisaluxuryhotels.com
+    - +.windsurf.build
     - +.windscribe.com
-    - +.windowsupdate.com
     - +.mywaytopay.info
     - +.mywaytopay.net
     - +.mywife.cc
@@ -17035,8 +17036,8 @@ payload:
     - +.na-att-idns.net
     - +.naacoalition.org
     - +.naaktevrouwenporno.com
+    - +.windowsupdate.com
     - +.windowsuem.com
-    - +.windowssearch.com
     - +.naiadsystems.com
     - +.naihenda.shop
     - +.naihendauou.lol
@@ -17054,7 +17055,7 @@ payload:
     - +.nakedgirls.biz
     - +.nakedmodelsxxx.com
     - +.nakednews.com
-    - +.windowsphone.com
+    - +.windowssearch.com
     - +.nakido.com
     - +.nalandabodhi.org
     - +.nalandawest.org
@@ -17065,13 +17066,13 @@ payload:
     - +.namu.wiki
     - +.nan-net.com
     - +.nanopool.org
-    - +.windowsphone-int.com
+    - +.windowsphone.com
     - +.nanyang.com
     - +.nanyangpost.com
     - +.naoconto.com
     - +.napiszex.com
     - +.narod.ru
-    - +.windowsmarketplace.com
+    - +.windowsphone-int.com
     - +.nastranincad.com
     - +.nastrannx.com
     - +.nastrantraining.com
@@ -17080,9 +17081,9 @@ payload:
     - +.nastyvids.com
     - +.nat.moe
     - +.nataliefiore.com
-    - +.windowscommunity.net
+    - +.windowsmarketplace.com
     - +.natgeomaps.com
-    - +.windowsazure.com
+    - +.windowscommunity.net
     - +.nationalawakening.org
     - +.nationalclearingcentre.ru
     - +.nationalgeographic.com
@@ -17091,7 +17092,7 @@ payload:
     - +.nationalreview.com
     - +.nationthailand.com
     - +.nationwide.com
-    - +.windows8.hk
+    - +.windowsazure.com
     - +.naturalvoices.com
     - +.nature.com
     - +.naturemag.org
@@ -17118,8 +17119,8 @@ payload:
     - +.naverncp.com
     - +.navisworks.com
     - +.navisworks.net
+    - +.windows8.hk
     - +.windows.nl
-    - +.windows.net
     - +.naydex.net
     - +.nbabot.net
     - +.nbc.co
@@ -17138,9 +17139,9 @@ payload:
     - +.nbys.tv
     - +.nbys1.tv
     - +.nbyy.tv
-    - +.windows.com
+    - +.windows.net
     - +.nchrd.org
-    - +.windows-int.net
+    - +.windows.com
     - +.ncloud.com
     - +.ncn.org
     - +.ndi.org
@@ -17175,7 +17176,7 @@ payload:
     - +.neisolutions.com
     - +.neiworks.com
     - +.nejm.org
-    - +.100beatscheap.com
+    - +.windows-int.net
     - +.nekoslovakia.net
     - +.nekoxxx.com
     - +.nenastran.com
@@ -17184,7 +17185,7 @@ payload:
     - +.neo-miracle.com
     - +.neodb.social
     - +.neoforged.net
-    - +.wimpmusic.com
+    - +.100beatscheap.com
     - +.neovim.io
     - +.neow.in
     - +.neowin.net
@@ -17234,7 +17235,7 @@ payload:
     - +.netlifyusercontent.com
     - +.netlock.hu
     - +.netme.cc
-    - +.wilsoncenter.org
+    - +.wimpmusic.com
     - +.netpornsex.com
     - +.netpornsex.net
     - +.netsarang.com
@@ -17259,7 +17260,7 @@ payload:
     - +.newbeatsblackfriday.com
     - +.newbienudes.com
     - +.newbrazz.com
-    - +.willyporn.com
+    - +.wilsoncenter.org
     - +.newcenturymc.com
     - +.newchen.com
     - +.newdrediscount.com
@@ -17279,22 +17280,22 @@ payload:
     - +.newmonsterbeatsheadphones.com
     - +.newpipe.net
     - +.newpppp.com
+    - +.willyporn.com
     - +.willw.net
     - +.willberis.ru
     - +.willberiess.ru
     - +.wiliberes.ru
-    - +.wiley.com
     - +.news1.kr
     - +.news18.com
-    - +.wildxxxhardcore.com
+    - +.wiley.com
     - +.newsamerica.com
     - +.newsancai.com
-    - +.wildfreevideos.com
+    - +.wildxxxhardcore.com
     - +.newsblur.com
+    - +.wildfreevideos.com
     - +.wildfanny.com
     - +.wildeberris.ru
     - +.wildeberies.ru
-    - +.wildcamporn.com
     - +.newscorp.com
     - +.newscorpaustralia.com
     - +.newsensations.com
@@ -17303,15 +17304,15 @@ payload:
     - +.newsexxxx.com
     - +.newsfeed.com
     - +.newsgawakaru.com
+    - +.wildcamporn.com
     - +.wildbrris.ru
-    - +.wildbries.ru
     - +.newsmart.jp
     - +.newsmax.com
     - +.newsmax.in
     - +.newsmaxtv.com
     - +.newsnowfox.com
+    - +.wildbries.ru
     - +.wildbress.ru
-    - +.wildbirris.ru
     - +.newssyndication.com
     - +.newstamago.com
     - +.newstapa.org
@@ -17320,7 +17321,7 @@ payload:
     - +.newsukadops.com
     - +.newsupermariobrosu.com
     - +.newsweek.com
-    - +.wildbiries.ru
+    - +.wildbirris.ru
     - +.newtalk.tw
     - +.newthuhole.com
     - +.newtofea.com
@@ -17333,40 +17334,40 @@ payload:
     - +.nexitcore.com
     - +.nexo.com
     - +.nexo.io
-    - +.wildberrise.ru
+    - +.wildbiries.ru
     - +.nexon.com
     - +.nexon.io
     - +.nexon.net
+    - +.wildberrise.ru
     - +.wildberriess.ru
-    - +.wildberries.uz
     - +.nexpart.com
     - +.nexpart.tv
     - +.next.com
     - +.next.hk
     - +.nextapple.com
+    - +.wildberries.uz
     - +.wildberries.tm
-    - +.wildberries.tj
     - +.nextechafrica.net
-    - +.wildberries.ru
+    - +.wildberries.tj
     - +.nextgenerationcam.com
     - +.nextgenerationcenter.com
     - +.nextjs.org
-    - +.wildberries.lt
+    - +.wildberries.ru
     - +.nextmedia.com
-    - +.wildberries.kz
+    - +.wildberries.lt
     - +.nextmgz.com
     - +.nexton-net.jp
-    - +.wildberries.kg
+    - +.wildberries.kz
     - +.nextstop.com
+    - +.wildberries.kg
     - +.wildberries.ge
     - +.wildberries.eu
-    - +.wildberries.es
     - +.nextwork.hk
     - +.nextwork.tw
-    - +.wildberries.by
+    - +.wildberries.es
     - +.nexus-cdn.com
     - +.nexusmods.com
-    - +.wildberries.am
+    - +.wildberries.by
     - +.nflxext.com
     - +.nflximg.com
     - +.nflximg.net
@@ -17407,10 +17408,10 @@ payload:
     - +.nheos.com
     - +.11jav.com
     - +.nhk.jp
-    - +.wildberr.ru
+    - +.wildberries.am
     - +.nhkworld.jp
     - +.nhncorp.jp
-    - +.wildberiss.ru
+    - +.wildberr.ru
     - +.nic.gov
     - +.nic.ru
     - +.niceanimegames.com
@@ -17433,11 +17434,11 @@ payload:
     - +.niconico.com
     - +.nicoseiga.jp
     - +.nicovideo.jp
-    - +.wildberdes.ru
+    - +.wildberiss.ru
     - +.nightclub.eu
     - +.nights.fun
     - +.nightswatch.top
-    - +.wildbeeries.ru
+    - +.wildberdes.ru
     - +.nijiclamp.com
     - +.nijidoujin.com
     - +.nijie.info
@@ -17457,8 +17458,8 @@ payload:
     - +.nike-usa.com
     - +.nike.ci
     - +.nike.com
+    - +.wildbeeries.ru
     - +.wildbarries.ru
-    - +.wildbaries.ru
     - +.nike.gy
     - +.nike.hk
     - +.nike.host
@@ -17571,7 +17572,7 @@ payload:
     - +.nikesportswear.com
     - +.nikestares.com
     - +.nikestore.com
-    - +.wilberry.ru
+    - +.wildbaries.ru
     - +.nikestyles.com
     - +.nikeswim.com
     - +.niketaiwan.net
@@ -17592,20 +17593,20 @@ payload:
     - +.nikke-jp.com
     - +.nikke-kr.com
     - +.nikke-sea.com
+    - +.wilberry.ru
     - +.wilberris.ru
     - +.wilberies.ru
-    - +.wilberes.ru
     - +.nikkei.com
     - +.nikkei.jp
     - +.nikkei4946.com
-    - +.wiktionary.org
+    - +.wilberes.ru
     - +.nimg.jp
-    - +.wikiwand.com
+    - +.wiktionary.org
     - +.ninecommentaries.com
+    - +.wikiwand.com
     - +.wikivoyage.org
     - +.wikiversity.org
     - +.wikiunblocked.org
-    - +.wikisource.org
     - +.nineteentube.com
     - +.ninjaproxy.ninja
     - +.ninpu.cyou
@@ -17614,13 +17615,13 @@ payload:
     - +.nintendo.at
     - +.nintendo.be
     - +.nintendo.ch
+    - +.wikisource.org
     - +.wikisexguide.com
     - +.wikis.tw
     - +.wikiquote.org
-    - +.wikiporn.tv
     - +.nintendo.com
+    - +.wikiporn.tv
     - +.wikipedia.org
-    - +.wikipedia.com
     - +.nintendo.de
     - +.nintendo.dk
     - +.nintendo.es
@@ -17649,7 +17650,7 @@ payload:
     - +.niosii.net
     - +.nipbank.ru
     - +.nirsoft.net
-    - +.wikinews.org
+    - +.wikipedia.com
     - +.nist.gov
     - +.nitter.cc
     - +.nitter.net
@@ -17673,7 +17674,7 @@ payload:
     - +.njav.com
     - +.njav.tv
     - +.njavtv.com
-    - +.wikimediafoundation.org
+    - +.wikinews.org
     - +.njpw1972.com
     - +.nkcbank.ru
     - +.nke6.com
@@ -17686,7 +17687,7 @@ payload:
     - +.nna.jp
     - +.nnews.eu
     - +.nobel.se
-    - +.wikimediacloud.org
+    - +.wikimediafoundation.org
     - +.nodeget.com
     - +.nodeimage.com
     - +.nodejs.org
@@ -17747,7 +17748,7 @@ payload:
     - +.now-ashare.com
     - +.now-tv.com
     - +.now.com
-    - +.wikimedia.org
+    - +.wikimediacloud.org
     - +.now.sh
     - +.nowe.com
     - +.nowe.hk
@@ -17756,7 +17757,7 @@ payload:
     - +.noxinfluencer.com
     - +.noxygames.com
     - +.nozomi.la
-    - +.wikimapia.org
+    - +.wikimedia.org
     - +.npm.community
     - +.npmjs.com
     - +.npmjs.org
@@ -17777,7 +17778,7 @@ payload:
     - +.nskbl.ru
     - +.nsloon.com
     - +.nspk.ru
-    - +.wikileaks.pl
+    - +.wikimapia.org
     - +.ntc.party
     - +.ntd.com
     - +.ntd.tv
@@ -17785,17 +17786,17 @@ payload:
     - +.ntdimg.com
     - +.ntdtv-dc.com
     - +.ntdtv.ca
+    - +.wikileaks.pl
     - +.wikileaks.org
-    - +.wikileaks.lu
     - +.ntdtv.com
-    - +.wikileaks.eu
+    - +.wikileaks.lu
     - +.ntdtv.cz
     - +.ntdtv.fr
     - +.ntdtv.jp
     - +.ntdtv.kr
     - +.ntdtv.org
     - +.ntdtv.ru
-    - +.ntdtv.se
+    - +.wikileaks.eu
     - +.ntdtvla.com
     - +.ntdvideo.tw
     - +.ntdvn.com
@@ -20415,7 +20416,7 @@ payload:
     - +.rexcha.com
     - +.rexxx.org
     - +.rf-sim-mobile.ru
-    - +.rfa.org
+    - +.jiuse.icu
     - +.rferl.org
     - +.rfi.fr
     - +.rfi.my
@@ -22614,6 +22615,7 @@ payload:
     - +.t-ofp.ru
     - +.t-pulse.ru
     - +.t-splines.com
+    - +.t-static-wv.ru
     - +.t-static.ru
     - +.t-stekovka.ru
     - +.t-tech.dev
@@ -22725,6 +22727,7 @@ payload:
     - +.taylorfrancis.com
     - +.tb-esim.ru
     - +.tb.pro
+    - +.tb.ru
     - +.tbank-online.com
     - +.tbank.ru
     - +.tbcollege.org
@@ -25476,11 +25479,12 @@ payload:
     - +.adidas.com.ar
     - +.adidas.com.au
     - +.ntnews.com.au
+    - +.jiuse.com.co
     - +.ntdtv.com.tw
     - +.ntdtv.co.kr
     - +.ntdtv.co.il
-    - +.nstc.org.tw
     - +.wikiless.funami.tech
+    - +.nstc.org.tw
     - +.npa.go.jp
     - +.now.com.hk
     - +.nochubank.or.jp
@@ -25509,8 +25513,8 @@ payload:
     - +.nic.cz.cc
     - +.nhk.or.jp
     - +.nf.id.au
-    - +.1-apple.com.tw
     - +.wildberries.co.il
+    - +.1-apple.com.tw
     - +.nextwork.com.tw
     - +.nextwork.com.hk
     - +.nexttv.com.tw
@@ -25578,8 +25582,8 @@ payload:
     - +.motorola.co.uk
     - +.motorola.co.th
     - +.motorola.co.jp
-    - +.motorola.co.id
     - +.wirelessgroup.co.uk
+    - +.motorola.co.id
     - +.mortein.com.pk
     - +.mortein.com.ng
     - +.mortein.com.br
@@ -25588,8 +25592,8 @@ payload:
     - +.mortein.co.nz
     - +.mortein.co.in
     - +.morisawa.co.jp
-    - +.moneynet.com.tw
     - +.wisekey.com.hk
+    - +.moneynet.com.tw
     - +.money-link.com.tw
     - +.momoshop.com.tw
     - +.momomall.com.tw
@@ -25638,8 +25642,8 @@ payload:
     - +.mini.com.hr
     - +.mini.com.gt
     - +.mini.com.gr
-    - +.mini.com.ec
     - +.womenwill.com.br
+    - +.mini.com.ec
     - +.mini.com.do
     - +.mini.com.cy
     - +.mini.com.co
@@ -25665,7 +25669,6 @@ payload:
     - +.mi.nakn.jp
     - +.mi.mashiro.site
     - +.mi.kochudaho.me
-    - +.jiuse.com.co
     - +.metroradio.com.hk
     - +.metro.co.uk
     - +.merit-times.com.tw
